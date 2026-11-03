@@ -225,8 +225,11 @@ function act(a,k){
 const QS=new URLSearchParams(location.search);
 const ADMIN=QS.get("admin")==="1";
 const ORD=(QS.get("o")||"A").toUpperCase()==="B"?"B":"A";
-const FORM_ID="u5ghSHuuJUuLem1_Mvqgg6srEbhhml1Iq0yH75-lli5UNlBXRkFUTVc5WE9WT0kzMzFXWjJKVDAxTC4u";
-const FQ={res:"rbdcfdd1f19974fdcf2a973df528eca00",x:["r8100d8dd10a2015df96af08d460195ec","r9335876c3948864d433e55c64e5d4244","rb1f1cab3b9c883349f77236b15d1e0da"],y:["r2945387bdc6d43bcdc1d98d6a5aae1d8","r08b6bc0f61c0e47ab77b3d5fc8f48a9e","r1077e1c973367e210e148fa5d3543781"],pref:"rf4d50f1eb72b3d1120583f0abe6940ed",why:"re7570f12de7e6dc4b923efa8d2c59be9",chg:"r57c2dec9dbe5a051a585a5235f55252c",age:"r2ef6a2d60071f289bd5dbba930b0a74e"};
+const OPEN=QS.get("open")==="1";
+const FORM_ID=OPEN?"u5ghSHuuJUuLem1_Mvqgg6srEbhhml1Iq0yH75-lli5UQjVIV0w2RUpBQUFXSzJVSUc2RjZPVlVIUi4u":"u5ghSHuuJUuLem1_Mvqgg6srEbhhml1Iq0yH75-lli5UNlBXRkFUTVc5WE9WT0kzMzFXWjJKVDAxTC4u";
+const FQ0={res:"rbdcfdd1f19974fdcf2a973df528eca00",x:["r8100d8dd10a2015df96af08d460195ec","r9335876c3948864d433e55c64e5d4244","rb1f1cab3b9c883349f77236b15d1e0da"],y:["r2945387bdc6d43bcdc1d98d6a5aae1d8","r08b6bc0f61c0e47ab77b3d5fc8f48a9e","r1077e1c973367e210e148fa5d3543781"],pref:"rf4d50f1eb72b3d1120583f0abe6940ed",why:"re7570f12de7e6dc4b923efa8d2c59be9",chg:"r57c2dec9dbe5a051a585a5235f55252c",age:"r2ef6a2d60071f289bd5dbba930b0a74e"};
+const FQ_OPEN={res:"r70b81106ee6ac6ff40dab10430043754",x:["re39ef09927cc8f9dadf8381c979a1295","rfd7187f1dd26bbb788627ffd568a25f9","r0e02d39e6661627ce88349977881bb4d"],y:["r01946fc49fe4da1d90455d92c4c4c916","r7cbb3be6d5366989eb0fd95a6a3875f8","rd2b14a9a371dc620749bbfcef91bd40f"],pref:"ra9f20d47d7fe489ed2619b05ce9dc7ab",why:"rfa4dc7395d7d99af166d65e6afed0b61",chg:"r273bfec0f13f8dcdcebe3d07eac26aa9",age:"r4e8bd8d6926611a13f4aabfffd3304ea"};
+const FQ=OPEN?FQ_OPEN:FQ0;
 const LK=["1 Strongly disagree","2 Disagree","3 Neutral","4 Agree","5 Strongly agree"];
 const STM=["The app helped me order at the right store.","It was easy to understand.","It would annoy me if I ordered ahead from home with this app."];
 const TASK={1:"You are inside the Starbucks at Tech Square on the Georgia Tech campus. Order your usual iced latte for pickup at the store you are in.",2:"You are at home in Decatur. Order ahead your usual iced latte for pickup at your regular store, Tech Square.",3:"You are inside the Starbucks at Tech Square. On the Home screen, use the <b>Order again</b> button to reorder your usual iced latte from last Saturday, then place the order."};
